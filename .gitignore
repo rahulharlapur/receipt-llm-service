@@ -1,0 +1,62 @@
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+
+build/
+dist/
+*.egg-info/
+.eggs/
+
+
+*.log
+*.tmp
+*.swp
+.DS_Store
+
+
+.env
+.env.*
+
+
+*.gguf
+*.bin
+*.pt
+*.pth
+
+# Ollama local storage (Mac/Linux)
+~/.ollama/
+ollama_data/
+models/
+
+# ----------------------
+# 🧾 OCR / document processing
+# ----------------------
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tiff
+*.WEBP
+
+# If you store raw uploads separately, ignore that folder:
+uploads/
+scans/
+documents/
+
+# OCR output
+ocr_output/
+parsed_docs/
+
+
+.vscode/
+.idea/

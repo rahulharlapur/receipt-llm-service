@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+requests
+pillow
+pytesseract
+numpy
+opencv-python
